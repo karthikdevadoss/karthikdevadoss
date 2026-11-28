@@ -25,7 +25,8 @@ Under the hood:
 - a LangGraph workflow that survives a crash;
 - an MCP server with scoped bearer auth;
 - a GitHub knowledge pipeline;
-- a Postgres event ledger with versioned pricing.
+- a Postgres event ledger with versioned pricing;
+- the prompt-injection red team also runs as an Inspect AI task in CI.
 
 Start with the **[code tour](https://github.com/karthikdevadoss/agentic-software-delivery#code-tour-for-reviewers)**: ten files to read in order, and the trade-offs behind each design decision.
 
