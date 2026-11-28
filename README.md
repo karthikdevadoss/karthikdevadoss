@@ -1,84 +1,66 @@
 # Karthikeyan Devadoss
 
-### Senior Backend Engineer
-**Java • Spring Boot • Distributed Systems • AI-Assisted Software Delivery**
+**Senior AI Platform Engineer** · Berlin, Germany
+Python · LLM agents · MCP · evals · AWS, on about 10 years of backend engineering (Java / Spring Boot) since 2016.
 
-Berlin, Germany
+I build AI services that other people rely on, and I measure whether they work. Since early 2026 I have been one of a handful of engineers in the initial core AI team at NRG Energy, where I have worked since March 2022.
 
-I build production-oriented backend systems and explore how AI can safely participate in software engineering — from requirements and implementation to testing, incident diagnosis and production verification.
-
----
-
-## Flagship Engineering System
-
-### Agentic Software Delivery + Energy Customer Platform
-
-A production-deployed Java/Spring application connected to an AI-assisted software delivery and incident-repair system.
-
-| Engineering problem | Live system |
-|---|---|
-| **BUILD / OPERATE** | Energy Customer Platform |
-| **CHANGE** | AI Delivery Workbench |
-| **REPAIR** | Incident Triage Lab |
-| **VERIFY** | Engineering Evidence Dashboard |
-| **MEASURE** | AI Delivery Efficiency |
-
-The system demonstrates real backend engineering together with controlled AI-assisted software delivery.
-
-### Core engineering areas
-
-**Backend**
-Java 21 · Spring Boot · REST APIs · Spring Security · JWT · JPA/Hibernate · PostgreSQL · Flyway
-
-**Distributed / Production**
-Redis · Kafka / Transactional Outbox · Resilience4j · Docker · CI/CD · Observability · Railway
-
-**Testing & Verification**
-JUnit · Mockito · Testcontainers · WireMock · Test Impact Analysis · Selective Regression · Browser Verification
-
-**AI Engineering**
-LLMs · RAG · Embeddings · MCP · Tool Calling · Agents · Evals · Guardrails · Human Approval
+**[Live platform](https://agentic.karthikdevadoss.com)** · **[Flagship repository](https://github.com/karthikdevadoss/agentic-software-delivery)** · **[How I build with AI agents](https://agentic.karthikdevadoss.com/how-i-build)** · **[LinkedIn](https://www.linkedin.com/in/karthikeyan-devdoss/)**
 
 ---
 
-## How I use AI in software engineering
+## Flagship: Agentic Software Delivery
 
-I use AI where reasoning and generation create value:
+A live AI agent platform that makes real changes to a real Java application. No change lands until a person approves that exact change.
 
-- requirement interpretation
-- repository investigation
-- implementation planning
-- candidate code generation
-- incident diagnosis
-- documentation and evidence summarization
+| Try it | What you will see |
+| --- | --- |
+| [Ask the Codebase](https://agentic.karthikdevadoss.com/ask-codebase) | Answers from permission-filtered retrieval over the real repository, with sources and an OpenTelemetry trace of each answer |
+| [Workbench](https://agentic.karthikdevadoss.com/workbench) | The agent investigates and proposes a change, waits for a human approval tied to a content hash, then applies, tests, deploys and verifies it |
+| [Evals](https://agentic.karthikdevadoss.com/eval) | Seven labelled suites, including a prompt-injection red team, that fail the build when a score drops below its threshold |
+| [AI Usage](https://agentic.karthikdevadoss.com/ai-usage) | AI cost and value: cost per verified result, with metered spend kept apart from subscription usage (visitors see labelled demo data) |
 
-I do **not** treat the model as the authority for:
+Under the hood:
+- one budgeted model gateway with rate limits and a kill switch, failing closed (Postgres, advisory lock);
+- a LangGraph workflow that survives a crash;
+- an MCP server with scoped bearer auth;
+- a GitHub knowledge pipeline;
+- a Postgres event ledger with versioned pricing.
 
-- authorization
-- test pass/fail
-- deployment truth
-- production correctness
-- business invariants
-- cost arithmetic
+Start with the **[code tour](https://github.com/karthikdevadoss/agentic-software-delivery#code-tour-for-reviewers)**: ten files to read in order, and the trade-offs behind each design decision.
 
-Those are verified using deterministic software, runtime evidence and human approval where required.
+### Built in numbers
+
+Counted from git on 28 November 2026, for work since 8 September 2026:
+
+| | |
+| --- | --- |
+| Commits on the main branch | 789, across 51 different days |
+| Merged pull requests | 59, each gated by CI (16 required checks today) |
+| Code | about 55,000 lines of Python, 20,000 of Java and 11,000 of JavaScript |
+| Tests and evals | 176 test files and 7 evaluation suites |
+| Design records | 152 documents: decisions, lessons and incident write-ups |
+
+Most of this code is written by Claude Code, an AI coding agent, working under my direction. The rules it works under are kept in the repository:
+- a test counts only after it has been seen failing;
+- skipped is not passed;
+- a reviewer agent with no write access checks risky changes;
+- every session's token cost goes into the same ledger as the platform's own calls.
+
+[What those checks caught →](https://agentic.karthikdevadoss.com/how-i-build)
 
 ---
 
-## Current focus
+## How I use AI in engineering
 
-Building systems where AI can help engineers:
+AI does the work where reasoning and generation add value: interpreting requirements, investigating a repository, planning, writing candidate code, diagnosing incidents and summarising evidence.
 
-**Build → Change → Diagnose → Repair → Verify → Measure**
-
-while keeping production decisions observable, testable and controllable.
+It is **not** the authority for authorization, test results, deployment truth, business rules or cost arithmetic. Those are decided by deterministic code, runtime evidence and a person's approval where it matters.
 
 ---
 
-## Explore
+## Experience
 
-**Flagship repository:** `agentic-software-delivery`
-
-**Live systems:** Customer Platform · Workbench · Incident Triage · Engineering Dashboard · AI Delivery Efficiency
-
-**Professional profile:** LinkedIn
+- **NRG Energy** (USA; 5+ million retail customers), Senior Backend Developer, March 2022 – present. Core AI team since early 2026.
+- **Blue Cross Blue Shield Association**, Java Developer Consultant, June 2019 – March 2022.
+- **Marsh**, Java Backend Developer, December 2016 – June 2019.
