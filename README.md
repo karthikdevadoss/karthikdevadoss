@@ -5,7 +5,7 @@ Python · LLM agents · MCP · evals · AWS, on about 10 years of backend engine
 
 I build AI services that other people rely on, and I measure whether they work. Since early 2026 I have been one of a handful of engineers in the initial core AI team at NRG Energy, where I have worked since March 2022.
 
-**[Live platform](https://agentic.karthikdevadoss.com)** · **[Flagship repository](https://github.com/karthikdevadoss/agentic-software-delivery)** · **[How I build with AI agents](https://agentic.karthikdevadoss.com/how-i-build)** · **[LinkedIn](https://www.linkedin.com/in/karthikeyan-devdoss/)**
+**[Live platform](https://agentic.karthikdevadoss.com)** · **[Flagship repository](https://github.com/karthikdevadoss/agentic-software-delivery)** · **[How I build with AI agents](https://agentic.karthikdevadoss.com/how-i-build)** · **[Build story](https://agentic.karthikdevadoss.com/build-story)** · **[AI radar](https://agentic.karthikdevadoss.com/ai-radar)** · **[LinkedIn](https://www.linkedin.com/in/karthikeyan-devdoss/)**
 
 ---
 
@@ -49,6 +49,8 @@ Most of this code is written by Claude Code, an AI coding agent, working under m
 - every session's token cost goes into the same ledger as the platform's own calls.
 
 [What those checks caught →](https://agentic.karthikdevadoss.com/how-i-build)
+
+The full **[build story](https://agentic.karthikdevadoss.com/build-story)** shows the week-by-week history, which AI did what (Claude Code implements, ChatGPT reviews, Grok plans, I approve), what it cost with every figure's source, and the rework that made it better.
 
 ---
 
