@@ -1,9 +1,9 @@
 # Karthikeyan Devadoss
 
-**Senior AI Platform Engineer** · Berlin, Germany
-Python · LLM agents · MCP · evals · AWS, on about 10 years of backend engineering (Java / Spring Boot) since 2016.
+**Software Engineer** · Enterprise backend (Java, Spring Boot, AWS) · Applied AI · Berlin, Germany
+About ten years of recent enterprise backend work (Java / Spring Boot), now building applied-AI skills: LLM agents, MCP, evals.
 
-I build AI services that other people rely on, and I measure whether they work. Since early 2026 I have been one of a handful of engineers in the initial core AI team at NRG Energy, where I have worked since March 2022.
+I care whether software actually works: I debug, trace defects to their cause and verify fixes. From March 2022 to May 2026 I worked on NRG Energy's retail platform as a client assignment through my employer, Remote. My AI platform below is an AI-assisted engineering project, built substantially with Claude Code under rules I set.
 
 **[Live platform](https://agentic.karthikdevadoss.com)** · **[Flagship repository](https://github.com/karthikdevadoss/agentic-software-delivery)** · **[How I build with AI agents](https://agentic.karthikdevadoss.com/how-i-build)** · **[Build story](https://agentic.karthikdevadoss.com/build-story)** · **[AI radar](https://agentic.karthikdevadoss.com/ai-radar)** · **[LinkedIn](https://www.linkedin.com/in/karthikeyan-devdoss/)**
 
@@ -64,6 +64,7 @@ It is **not** the authority for authorization, test results, deployment truth, b
 
 ## Experience
 
-- **NRG Energy** (USA; 5+ million retail customers), Senior Backend Developer, March 2022 – present. Core AI team since early 2026.
+- **NRG Energy** (USA; 5+ million retail customers), Senior Backend Developer, March 2022 – May 2026 (client assignment; employer: Remote GmbH).
 - **Blue Cross Blue Shield Association**, Java Developer Consultant, June 2019 – March 2022.
 - **Marsh**, Java Backend Developer, December 2016 – June 2019.
+- Earlier: testing and software development roles in India and the USA.
